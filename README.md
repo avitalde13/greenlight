@@ -2,7 +2,7 @@
 
 **Get the green light, faster.** Multi-tenant approval and purchasing workflows for organizations.
 
-Live: https://approval-workflows.up.railway.app
+Live: https://greenlight-np6z.onrender.com
 
 Employees submit requests (purchases, expenses, time off). Each request moves through a configurable approval chain, for example **Manager → Finance → VP**, with email notifications at every step and a complete audit trail. An AI layer classifies incoming requests and flags anomalies such as unusual amounts or first-time vendors.
 
